@@ -1108,7 +1108,7 @@ class _MainCustomerShellState extends State<MainCustomerShell> {
                       Text('اختر المدينة', style: TextStyle(fontSize: 12, color: Colors.black54)),
                       SizedBox(height: 6),
                       DropdownButtonFormField<String>(
-                        initialValue: _selectedCity,
+                        value: _selectedCity,
                         decoration: InputDecoration(
                           border: OutlineInputBorder(borderRadius: BorderRadius.circular(12)),
                           contentPadding: EdgeInsets.symmetric(horizontal: 12, vertical: 10),
